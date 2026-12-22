@@ -5,11 +5,11 @@
 <a href="https://github.com/camaraproject/KnowYourCustomerAgeVerification" title="Repo Size"><img src="https://img.shields.io/github/repo-size/camaraproject/KnowYourCustomerAgeVerification?style=plastic"></a>
 <a href="https://github.com/camaraproject/KnowYourCustomerAgeVerification/blob/main/LICENSE" title="License"><img src="https://img.shields.io/badge/License-Apache%202.0-green.svg?style=plastic"></a>
 <a href="https://github.com/camaraproject/KnowYourCustomerAgeVerification/releases/latest" title="Latest Release"><img src="https://img.shields.io/github/release/camaraproject/KnowYourCustomerAgeVerification?style=plastic"></a>
-<a href="https://github.com/camaraproject/Governance/blob/main/ProjectStructureAndRoles.md" title="Sandbox API Repository"><img src="https://img.shields.io/badge/Sandbox%20API%20Repository-yellow?style=plastic"></a>
+<a href="https://github.com/camaraproject/Governance/blob/main/ProjectStructureAndRoles.md" title="Incubating API Repository"><img src="https://img.shields.io/badge/Incubating%20API%20Repository-green?style=plastic"></a>
 
 # KnowYourCustomerAgeVerification
 
-Sandbox API Repository to describe, develop, document, and test the KnowYourCustomerAgeVerification Service API(s) within the Sub Project [Know Your Customer](https://lf-camaraproject.atlassian.net/wiki/x/I4DGB).
+Incubating API Repository to evolve and maintain the definitions and documentation of the KnowYourCustomerAgeVerification Service API(s) within the Sub Project [Know Your Customer](https://lf-camaraproject.atlassian.net/wiki/x/I4DGB).
 
 * API Repository [wiki page](https://lf-camaraproject.atlassian.net/wiki/x/mYAzC)
 
@@ -20,6 +20,7 @@ Sandbox API Repository to describe, develop, document, and test the KnowYourCust
   * check if the contract holder of the subscription associated to the provided phone number is of the same age or older than a provided age, in order to provide age-restricted services, access to its age-restricted website etc..
 * Describe, develop, document, and test the API(s)
 * Started: September 2023 (within [KnowYourCustomer](https://github.com/camaraproject/KnowYourCustomer))
+* Incubating stage since: December 2026
 
 <!-- CAMARA:RELEASE-INFO:START -->
 <!-- The following section is automatically maintained by the CAMARA project-administration tooling: https://github.com/camaraproject/project-administration -->
